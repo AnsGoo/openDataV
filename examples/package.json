@@ -21,7 +21,7 @@
     "@codemirror/view": "^6.22.0",
     "axios": "^0.34.0",
     "codemirror": "^6.0.1",
-    "lodash-es": "^4.17.21",
+    "lodash-es": "^4.18.1",
     "mitt": "^3.0.1",
     "naive-ui": "^2.36.0",
     "nprogress": "^0.2.0",
